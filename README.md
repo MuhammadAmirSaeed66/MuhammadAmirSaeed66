@@ -6,6 +6,16 @@
 
 > I’m seeking **postdoctoral opportunities in Bayesian optimization**. [Get in touch](mailto:m.saeed@campus.unimib.it) to discuss a project or a position.
 
+## Which experiments should an AI agent run?
+
+[![Bayesian optimization on a simulated surface with three initial samples and six GP-UCB queries, alongside the proposed AutoML controller](search.svg)](https://muhammadamirsaeed.com/figures/controller.webp)
+
+**The search.** Watch a Gaussian process balance predicted performance and uncertainty on a simulated landscape. Gold marks the best score found in nine trials.
+
+**The proposal.** A language model suggests pipelines. A Bayesian controller weighs their expected value against runtime and memory limits. Only approved tests spend the budget, and each result informs the next decision.
+
+[View the full controller diagram ↗](https://muhammadamirsaeed.com/figures/controller.webp)
+
 ## Research in code
 
 ### [MNL-BO · Learning from comparisons](https://github.com/MuhammadAmirSaeed66/MNL-BO)
